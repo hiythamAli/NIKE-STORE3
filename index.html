@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Jacket Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Nike Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="user-icon">👤</div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text fade">
+      <h1>Wear your Style<br>with Comfort</h1>
+      <div class="desc">
+        <h3>Relaxed<br>Thick</h3>
+        <p class="info">
+          Experience the warmth and stiffness in every wear! Our cozy jackets are made with care,
+          designed for everyday comfort, and crafted to keep you stylish and relaxed.
+        </p>
+      </div>
+    </div>
+
+    <div class="hero-image fade">
+      <div class="glow-bg"></div>
+
+      <!-- Quantity Selector -->
+      <div class="quantity-box">
+        <button id="decrease">−</button>
+        <span id="quantity">1</span>
+        <button id="increase">+</button>
+      </div>
+
+      <img id="jacketImg" src="images/jacket1.png" alt="Jacket">
+
+      <!-- Dynamic Price -->
+      <div id="dynamicPrice" class="dynamic-price">$100</div>
+    </div>
+
+    <div class="size-options fade">
+      <button class="size active" data-color="#FF6500" data-img="images/jacket1.png" data-price="100">100$</button>
+      <button class="size" data-color="#181C14" data-img="images/jacket2.png" data-price="120">120$</button>
+      <button class="size" data-color="#450693" data-img="images/jacket3.png" data-price="90">90$</button>
+    </div>
+
+    <div class="add-cart fade">
+      <button>Add to cart</button>
+    </div>
+  </main>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
